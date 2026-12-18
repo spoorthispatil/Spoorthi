@@ -21,6 +21,10 @@ export type Project = {
   learned: string
   accent: 'lime' | 'coral'
   featured: boolean
+  links?: {
+    repo?: string
+    live?: string
+  }
 }
 
 export const projects: Project[] = [
@@ -69,6 +73,10 @@ export const projects: Project[] = [
       'Structured prompts and chunking beat one giant prompt — and every AI feature needs a degraded path that still ships value.',
     accent: 'lime',
     featured: true,
+    links: {
+      repo: 'https://github.com/spoorthispatil/Blackbox.git',
+      live: 'https://blackbox-lspfqjbyeyswj2zhkrnlce.streamlit.app/',
+    },
   },
   {
     id: 'careerlens',
@@ -92,6 +100,10 @@ export const projects: Project[] = [
       'Serving a model is a product problem: clean request contracts and predictable errors matter as much as accuracy.',
     accent: 'coral',
     featured: true,
+    links: {
+      repo: 'https://github.com/spoorthispatil/CareerLens.git',
+      live: 'https://career-lens-csac.vercel.app/',
+    },
   },
   {
     id: 'segmentation',
@@ -116,10 +128,40 @@ export const projects: Project[] = [
       'Segmentation only earns its keep when each cluster maps to a decision someone can actually make.',
     accent: 'lime',
     featured: true,
+    links: {
+      repo: 'https://github.com/spoorthispatil/Customer_Segementation.git',
+    },
+  },
+  {
+    id: 'sentiscope',
+    index: '05',
+    title: 'SentiScope',
+    tagline: 'Financial-text sentiment intelligence engine',
+    year: '2025',
+    role: 'Solo build',
+    stack: ['Python', 'Flask'],
+    metrics: [
+      { value: 2, label: 'modes: single text & batch CSV' },
+      { value: 1, label: 'finance-specific lexicon (Loughran-McDonald)' },
+    ],
+    problem:
+      'General-purpose sentiment tools misread financial language — words like "liability" or "tax" are neutral in finance but read as negative elsewhere — so the scores were not trustworthy for analysts.',
+    contribution:
+      'Built the Flask web app on the Loughran-McDonald financial dictionary, with single-text and batch CSV analysis, keyword extraction and visualisations.',
+    results:
+      'A deployed sentiment web app that scores financial text, processes whole CSVs in one pass and shows the drivers behind each score.',
+    learned:
+      'Domain vocabulary matters more than model complexity — the right lexicon beat a generic one for finance text.',
+    accent: 'lime',
+    featured: true,
+    links: {
+      repo: 'https://github.com/spoorthispatil/SentiScope.git',
+      live: 'https://sentimental-analysis-plum.vercel.app/',
+    },
   },
   {
     id: 'chainpulse',
-    index: '05',
+    index: '06',
     title: 'ChainPulse',
     tagline: 'Supply chain operations app',
     year: '2025',
@@ -135,7 +177,7 @@ export const projects: Project[] = [
   },
   {
     id: 'placement',
-    index: '06',
+    index: '07',
     title: 'Campus Placement Tracker',
     tagline: 'OOP-driven records system',
     year: '2024',

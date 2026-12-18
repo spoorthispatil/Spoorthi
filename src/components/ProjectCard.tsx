@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Github } from 'lucide-react'
 import type { Project } from '@/data/projects'
 import { cn } from '@/lib/utils'
 import { CountUp } from './ui/CountUp'
@@ -70,6 +70,29 @@ export function ProjectCard({ project, onOpen }: Props) {
                 strokeWidth={1.8}
               />
             </span>
+            <div className="relative z-20 flex items-center gap-3">
+              {project.links?.live && (
+                <a
+                  href={project.links.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.16em] text-lime link-underline focus-ring"
+                >
+                  Live <ArrowUpRight className="h-3 w-3" strokeWidth={2} />
+                </a>
+              )}
+              {project.links?.repo && (
+                <a
+                  href={project.links.repo.replace(/\.git$/, '')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.title} source on GitHub`}
+                  className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/70 transition-colors hover:text-lime focus-ring"
+                >
+                  <Github className="h-3.5 w-3.5" strokeWidth={1.8} /> Code
+                </a>
+              )}
+            </div>
             <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted lg:hidden">
               {project.role}
             </span>

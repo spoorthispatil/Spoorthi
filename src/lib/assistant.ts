@@ -57,6 +57,15 @@ const topics: Topic[] = [
     }),
   },
   {
+    id: 'sentiscope',
+    keywords: ['sentiscope', 'sentiment', 'loughran', 'mcdonald', 'financial text', 'nlp'],
+    reply: () => ({
+      text: `SentiScope is a financial-text sentiment engine. I built the Flask web app on the Loughran-McDonald financial dictionary, with single-text and batch CSV analysis, keyword extraction and visualisations — because general sentiment tools misread finance vocabulary. It is live, and the source is on GitHub.`,
+      chips: ['What is CareerLens?', 'Which tools did you use?', 'Show me the projects'],
+      section: 'projects',
+    }),
+  },
+  {
     id: 'goldenhour',
     keywords: ['goldenhour', 'golden hour', 'hospital', 'emergency', 'triage', 'ambulance', 'socket'],
     reply: () => ({
@@ -183,9 +192,9 @@ const topics: Topic[] = [
   },
   {
     id: 'achievements',
-    keywords: ['achievement', 'hackathon', 'award', 'certificate', 'certification', 'hack malenadu', 'top 30', 'winner', 'won'],
+    keywords: ['achievement', 'hackathon', 'award', 'certificate', 'certification', 'hack arena', 'top 30', 'winner', 'won'],
     reply: () => ({
-      text: `I finished in the Top 30 at Hack Malenadu '26 in the Consumer & Retail track, and won a poster-making competition. On the certification side: Data Science with Python, an ML internship with My Job Grow (IIT Bombay Techfest) and an ML trainee certificate from Corizo (IIT Bombay Mood Indigo).`,
+      text: `I finished in the Top 30 at Hack Arena '26 in the Consumer & Retail track, and won a poster-making competition. On the certification side: Data Science with Python, an ML internship with My Job Grow (IIT Bombay Techfest) and an ML trainee certificate from Corizo (IIT Bombay Mood Indigo).`,
       chips: ['What is your education?', 'Tell me about your internships', 'Show me your education'],
       section: 'education',
     }),

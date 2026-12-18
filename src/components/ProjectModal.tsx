@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { X } from 'lucide-react'
+import { ArrowUpRight, Github, X } from 'lucide-react'
 import type { Project } from '@/data/projects'
 import { CountUp } from './ui/CountUp'
 
@@ -139,7 +139,31 @@ export function ProjectModal({ project, onClose }: Props) {
               </div>
             </div>
 
-            <div className="flex items-center justify-end gap-3 border-t border-line/10 px-5 py-4 sm:px-8">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line/10 px-5 py-4 sm:px-8">
+              <div className="flex flex-wrap items-center gap-2">
+                {project.links?.live && (
+                  <a
+                    href={project.links.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-lime/60 bg-lime/10 px-3.5 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-lime transition-colors hover:bg-lime hover:text-void focus-ring"
+                  >
+                    Live demo
+                    <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.8} />
+                  </a>
+                )}
+                {project.links?.repo && (
+                  <a
+                    href={project.links.repo.replace(/\.git$/, '')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-line/20 px-3.5 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/80 transition-colors hover:border-lime/60 hover:text-lime focus-ring"
+                  >
+                    <Github className="h-3.5 w-3.5" strokeWidth={1.8} />
+                    Source
+                  </a>
+                )}
+              </div>
               <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
                 esc to close
               </span>

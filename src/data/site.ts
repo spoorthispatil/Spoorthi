@@ -25,7 +25,7 @@ export const profile = {
 export const heroStats = [
   { value: 9.3, suffix: ' CGPA', label: 'BCA, KLE Technological University', decimals: 1 },
   { value: 2, suffix: '', label: 'ML internships', decimals: 0 },
-  { value: 30, prefix: 'Top ', suffix: '', label: "Hack Malenadu '26", decimals: 0 },
+  { value: 30, prefix: 'Top ', suffix: '', label: "Hack Arena '26", decimals: 0 },
   { value: 7, suffix: '', label: 'Languages spoken', decimals: 0 },
 ] as const
 
@@ -74,7 +74,7 @@ export const education = [
 
 export const achievements = [
   {
-    title: "Top 30 — Hack Malenadu '26",
+    title: "Top 30 — Hack Arena '26",
     detail: 'Consumer & Retail track, team finalist',
     tag: 'Hackathon',
   },
