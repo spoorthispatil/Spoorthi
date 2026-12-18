@@ -152,6 +152,17 @@ export function ProjectModal({ project, onClose }: Props) {
                     <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.8} />
                   </a>
                 )}
+                {project.links?.altLive && (
+                  <a
+                    href={project.links.altLive.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-line/20 px-3.5 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/80 transition-colors hover:border-lime/60 hover:text-lime focus-ring"
+                  >
+                    {project.links.altLive.label}
+                    <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.8} />
+                  </a>
+                )}
                 {project.links?.repo && (
                   <a
                     href={project.links.repo.replace(/\.git$/, '')}

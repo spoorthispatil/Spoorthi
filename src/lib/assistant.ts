@@ -87,7 +87,7 @@ const topics: Topic[] = [
     id: 'careerlens',
     keywords: ['careerlens', 'ats', 'resume scor', 'keyword gap', 'job description'],
     reply: () => ({
-      text: `CareerLens is an ATS resume scoring platform. I built the FastAPI ML service behind it: resume classification, a 0–100 ATS-style score and a keyword gap analysis against the target role, then deployed it live on Vercel with a web dashboard. Serving the model turned out to be the real work — clean request contracts and predictable errors matter as much as accuracy.`,
+      text: `CareerLens is an ATS resume scoring platform. I built the FastAPI ML service behind it: resume classification, a 0–100 ATS-style score and a keyword gap analysis against the target role, then containerised it with Docker for Hugging Face Spaces and deployed it on Vercel too, with a web dashboard. Serving the model turned out to be the real work — clean request contracts and predictable errors matter as much as accuracy.`,
       chips: ['What is Customer Segmentation?', 'What is your tech stack?', 'Show me the projects'],
       section: 'projects',
     }),

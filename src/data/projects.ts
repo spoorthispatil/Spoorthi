@@ -24,6 +24,7 @@ export type Project = {
   links?: {
     repo?: string
     live?: string
+    altLive?: { label: string; url: string }
     report?: string
   }
 }
@@ -87,7 +88,7 @@ export const projects: Project[] = [
     tagline: 'ATS resume scoring platform',
     year: '2025',
     role: 'Solo build — ML service',
-    stack: ['FastAPI', 'Scikit-learn', 'Vercel'],
+    stack: ['FastAPI', 'Scikit-learn', 'Docker', 'Vercel'],
     metrics: [
       { value: 98.45, decimals: 2, suffix: '%', label: 'category classifier accuracy' },
       { value: 37, label: 'automated tests passing' },
@@ -96,7 +97,7 @@ export const projects: Project[] = [
     problem:
       'Applicants get rejected by keyword filters without ever learning why, and generic advice does not map to a specific job description.',
     contribution:
-      'Built the FastAPI ML microservice: resume classification, an ATS-style score and a keyword gap analysis against the target role, then deployed it on Vercel.',
+      'Built the FastAPI ML microservice: resume classification, an ATS-style score and a keyword gap analysis against the target role, then containerised it with Docker for Hugging Face Spaces and deployed it on Vercel too.',
     results:
       'A scoring service that returns a role classification, a 0–100 ATS score and the exact missing keywords, deployed live with a web dashboard.',
     learned:
@@ -107,6 +108,7 @@ export const projects: Project[] = [
       report: '/reports/careerlens-report.pdf',
       repo: 'https://github.com/spoorthispatil/CareerLens.git',
       live: 'https://career-lens-six-eta.vercel.app/',
+      altLive: { label: 'Hugging Face', url: 'https://spoorthispatil-careerlens.hf.space/' },
     },
   },
   {
