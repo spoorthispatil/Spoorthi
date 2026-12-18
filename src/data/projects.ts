@@ -24,6 +24,7 @@ export type Project = {
   links?: {
     repo?: string
     live?: string
+    report?: string
   }
 }
 
@@ -57,11 +58,11 @@ export const projects: Project[] = [
     title: 'Black-Box Reverse Engineering',
     tagline: 'GenAI explanations for compiled binaries',
     year: '2026',
-    role: 'Solo build',
+    role: 'Team project — 4-member BCA group',
     stack: ['Python', 'Streamlit', 'Ghidra', 'Groq LLM'],
     metrics: [
-      { value: 1, label: 'upload to readable summary' },
-      { value: 100, suffix: '%', label: 'offline fallback coverage' },
+      { value: 3, label: 'sample programs verified against the original' },
+      { value: 32, label: 'automated tests passing' },
     ],
     problem:
       'Reading decompiled output is slow and assumes reverse-engineering fluency, which locks most people out of understanding what a binary actually does.',
@@ -74,6 +75,7 @@ export const projects: Project[] = [
     accent: 'lime',
     featured: true,
     links: {
+      report: '/reports/blackbox-report.pdf',
       repo: 'https://github.com/spoorthispatil/Blackbox.git',
       live: 'https://blackbox-lspfqjbyeyswj2zhkrnlce.streamlit.app/',
     },
@@ -85,24 +87,26 @@ export const projects: Project[] = [
     tagline: 'ATS resume scoring platform',
     year: '2025',
     role: 'Solo build — ML service',
-    stack: ['FastAPI', 'Scikit-learn', 'Docker'],
+    stack: ['FastAPI', 'Scikit-learn', 'Vercel'],
     metrics: [
-      { value: 3, label: 'signals: class, score, gaps' },
-      { value: 1, suffix: ' cmd', label: 'containerised deploy' },
+      { value: 98.45, decimals: 2, suffix: '%', label: 'category classifier accuracy' },
+      { value: 37, label: 'automated tests passing' },
+      { value: 11, label: 'companies in fit ranking' },
     ],
     problem:
       'Applicants get rejected by keyword filters without ever learning why, and generic advice does not map to a specific job description.',
     contribution:
-      'Built the FastAPI ML microservice: resume classification, an ATS-style score and a keyword gap analysis against the target role, then containerised it with Docker.',
+      'Built the FastAPI ML microservice: resume classification, an ATS-style score and a keyword gap analysis against the target role, then deployed it on Vercel.',
     results:
-      'A scoring service that returns a role classification, a 0–100 ATS score and the exact missing keywords, packaged so it can drop into any frontend.',
+      'A scoring service that returns a role classification, a 0–100 ATS score and the exact missing keywords, deployed live with a web dashboard.',
     learned:
       'Serving a model is a product problem: clean request contracts and predictable errors matter as much as accuracy.',
     accent: 'coral',
     featured: true,
     links: {
+      report: '/reports/careerlens-report.pdf',
       repo: 'https://github.com/spoorthispatil/CareerLens.git',
-      live: 'https://career-lens-csac.vercel.app/',
+      live: 'https://career-lens-six-eta.vercel.app/',
     },
   },
   {
@@ -139,10 +143,10 @@ export const projects: Project[] = [
     tagline: 'Financial-text sentiment intelligence engine',
     year: '2025',
     role: 'Solo build',
-    stack: ['Python', 'Flask'],
+    stack: ['Python', 'Flask', 'Pandas', 'Chart.js'],
     metrics: [
-      { value: 2, label: 'modes: single text & batch CSV' },
-      { value: 1, label: 'finance-specific lexicon (Loughran-McDonald)' },
+      { value: 500, label: 'texts per batch run' },
+      { value: 86531, label: 'words in the LM dictionary' },
     ],
     problem:
       'General-purpose sentiment tools misread financial language — words like "liability" or "tax" are neutral in finance but read as negative elsewhere — so the scores were not trustworthy for analysts.',
@@ -155,6 +159,7 @@ export const projects: Project[] = [
     accent: 'lime',
     featured: true,
     links: {
+      report: '/reports/sentiscope-report.pdf',
       repo: 'https://github.com/spoorthispatil/SentiScope.git',
       live: 'https://sentimental-analysis-plum.vercel.app/',
     },

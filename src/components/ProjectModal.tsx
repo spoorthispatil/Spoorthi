@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Github, X } from 'lucide-react'
+import { ArrowUpRight, FileText, Github, X } from 'lucide-react'
 import type { Project } from '@/data/projects'
 import { CountUp } from './ui/CountUp'
 
@@ -161,6 +161,17 @@ export function ProjectModal({ project, onClose }: Props) {
                   >
                     <Github className="h-3.5 w-3.5" strokeWidth={1.8} />
                     Source
+                  </a>
+                )}
+                {project.links?.report && (
+                  <a
+                    href={project.links.report}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-line/20 px-3.5 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/80 transition-colors hover:border-lime/60 hover:text-lime focus-ring"
+                  >
+                    <FileText className="h-3.5 w-3.5" strokeWidth={1.8} />
+                    Report
                   </a>
                 )}
               </div>

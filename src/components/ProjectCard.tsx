@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github } from 'lucide-react'
+import { ArrowUpRight, FileText, Github } from 'lucide-react'
 import type { Project } from '@/data/projects'
 import { cn } from '@/lib/utils'
 import { CountUp } from './ui/CountUp'
@@ -90,6 +90,17 @@ export function ProjectCard({ project, onOpen }: Props) {
                   className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/70 transition-colors hover:text-lime focus-ring"
                 >
                   <Github className="h-3.5 w-3.5" strokeWidth={1.8} /> Code
+                </a>
+              )}
+              {project.links?.report && (
+                <a
+                  href={project.links.report}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.title} project report (PDF)`}
+                  className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.16em] text-ink/70 transition-colors hover:text-lime focus-ring"
+                >
+                  <FileText className="h-3.5 w-3.5" strokeWidth={1.8} /> Report
                 </a>
               )}
             </div>
