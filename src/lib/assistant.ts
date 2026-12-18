@@ -194,7 +194,7 @@ const topics: Topic[] = [
     id: 'achievements',
     keywords: ['achievement', 'hackathon', 'award', 'certificate', 'certification', 'hack arena', 'top 30', 'winner', 'won'],
     reply: () => ({
-      text: `I finished in the Top 30 at Hack Arena '26 in the Consumer & Retail track, and won a poster-making competition. On the certification side: Data Science with Python, an ML internship with My Job Grow (IIT Bombay Techfest) and an ML trainee certificate from Corizo (IIT Bombay Mood Indigo).`,
+      text: `I finished in the Top 30 at Hack Arena '26 in the Consumer & Retail track, where my team built NextStep, a career guidance platform, and I won a poster-making competition. On the certification side: Data Science with Python, an ML internship with My Job Grow (IIT Bombay Techfest) and an ML trainee certificate from Corizo (IIT Bombay Mood Indigo).`,
       chips: ['What is your education?', 'Tell me about your internships', 'Show me your education'],
       section: 'education',
     }),
@@ -234,7 +234,7 @@ const topics: Topic[] = [
       'open to',
     ],
     reply: () => ({
-      text: `I'm open to fresher roles — data analyst, ML / data science, or full-stack developer. ${profile.availability} The fastest route is email: ${profile.email}.`,
+      text: `${profile.availability} The fastest route is email: ${profile.email}.`,
       chips: ['Where are you based?', 'What are your projects?', 'Show me the contact section'],
       section: 'contact',
     }),

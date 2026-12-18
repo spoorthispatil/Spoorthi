@@ -16,7 +16,7 @@ export const profile = {
   // Generated from public/resume.html, served as a static file.
   resumeUrl: '/resume.pdf',
   resumeFileName: 'Spoorthi-S-Patil-Resume.pdf',
-  availability: 'Open to fresher roles — data analyst, ML / data science, full-stack developer.',
+  availability: 'Open to fresher roles — IT administration & technical support, ML / data science, data analyst, full-stack developer.',
   summary:
     "BCA student with a 9.3 CGPA and hands-on experience in data analysis, machine learning and full-stack web development. I work in Python, SQL, Excel and Power BI for data cleaning, exploratory analysis and visualisation, and I've shipped ML projects in customer segmentation, sentiment analysis and stock forecasting alongside freelance web development and IT administration.",
   roles: ['Data Analyst', 'ML Engineer', 'Full-Stack Developer'],
@@ -75,7 +75,7 @@ export const education = [
 export const achievements = [
   {
     title: "Top 30 — Hack Arena '26",
-    detail: 'Consumer & Retail track, team finalist',
+    detail: 'Consumer & Retail track — team built NextStep, a career guidance platform',
     tag: 'Hackathon',
   },
   { title: 'Winner — Poster Making Competition', detail: 'Design & communication', tag: 'Award' },
