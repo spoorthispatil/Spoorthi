@@ -27,7 +27,7 @@ export const knowledge = {
   summary: profile.summary,
 
   projects: {
-    overview: `I've built ${projects.length} projects; these are the five I'd lead with: ${list(
+    overview: `I've built ${projects.length} projects; these are the six I'd lead with: ${list(
       featured.map(projectLine),
     )}.`,
 

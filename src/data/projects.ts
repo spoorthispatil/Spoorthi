@@ -170,17 +170,29 @@ export const projects: Project[] = [
     id: 'chainpulse',
     index: '06',
     title: 'ChainPulse',
-    tagline: 'Supply chain operations app',
-    year: '2025',
+    tagline: 'Role-based supply chain management system',
+    year: '2026',
     role: 'Full-stack',
-    stack: ['MongoDB', 'Express', 'React', 'Node.js'],
-    metrics: [{ value: 3, label: 'role tiers' }],
-    problem: 'Supply chain updates lived in spreadsheets with no shared source of truth or access control.',
-    contribution: 'Built the MERN app with role-based access and a motion-led interface using Framer Motion.',
-    results: 'A working operations dashboard where each role sees exactly the records it should.',
+    stack: ['MongoDB', 'Express', 'React', 'Node.js', 'Socket.io'],
+    metrics: [
+      { value: 4, label: 'operational roles plus an admin panel' },
+      { value: 12, label: 'database collections' },
+    ],
+    problem:
+      'Stock alerts, purchase approvals, goods receiving and shipments lived in spreadsheets and phone calls, so nobody had a live, shared view of the supply chain.',
+    contribution:
+      'Built the MERN system end to end: a procure-to-deliver workflow (requisition, approval, purchase order, goods receipt, shipment), JWT login with role-based access, live Socket.io updates and a separate admin panel.',
+    results:
+      'A deployed system where each role sees only its own screens, inventory updates automatically when goods are verified, and managers get live dashboards. Hosted on MongoDB Atlas, Render and Vercel.',
     learned: 'Permission boundaries are a data-model decision before they are a UI decision.',
     accent: 'coral',
-    featured: false,
+    featured: true,
+    links: {
+      report: '/reports/chainpulse-report.pdf',
+      repo: 'https://github.com/spoorthispatil/ChainPulse.git',
+      live: 'https://chain-pulse-pearl.vercel.app/',
+      altLive: { label: 'Admin panel', url: 'https://chainpulse-admin.vercel.app/' },
+    },
   },
   {
     id: 'placement',
@@ -197,5 +209,29 @@ export const projects: Project[] = [
     learned: 'Good object boundaries make later features cheap; bad ones make everything expensive.',
     accent: 'lime',
     featured: false,
+  },
+  {
+    id: 'furnihub',
+    index: '08',
+    title: 'FurniHub',
+    tagline: 'Furniture shopping and rental storefront',
+    year: '2026',
+    role: 'Solo build',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+    metrics: [{ value: 210, label: 'products in the catalogue' }],
+    problem:
+      'Furniture shopping meant visiting showrooms, and most sites offered purchase only, with no flexible rental option and no easy way to filter a large catalogue.',
+    contribution:
+      'Built a responsive storefront with Buy and Rent modes, four categories with type, price and colour filters, product galleries with a drag-to-rotate view, a cart and a delivery form.',
+    results:
+      'A serverless site hosted free on GitHub Pages that takes a customer from sign-in to an order confirmation.',
+    learned: 'Generating the catalogue in JavaScript kept hosting free and mirrors the shape a real back end would supply later.',
+    accent: 'lime',
+    featured: false,
+    links: {
+      report: '/reports/furnihub-report.pdf',
+      repo: 'https://github.com/spoorthispatil/FurniHub.git',
+      live: 'https://spoorthispatil.github.io/FurniHub/',
+    },
   },
 ]

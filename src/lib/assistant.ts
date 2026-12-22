@@ -66,6 +66,24 @@ const topics: Topic[] = [
     }),
   },
   {
+    id: 'chainpulse',
+    keywords: ['chainpulse', 'supply chain', 'mern', 'inventory', 'logistics', 'procurement'],
+    reply: () => ({
+      text: `ChainPulse is a role-based supply chain management system on the MERN stack. It covers the full procure-to-deliver cycle — requisition, approval, purchase order, goods receipt and shipment — with four operational roles plus a separate admin panel, JWT login and live Socket.io updates. It is deployed on MongoDB Atlas, Render and Vercel, and the report and source are linked on the project.`,
+      chips: ['What is CareerLens?', 'Tell me about FurniHub', 'Show me the projects'],
+      section: 'projects',
+    }),
+  },
+  {
+    id: 'furnihub',
+    keywords: ['furnihub', 'furniture', 'rental', 'rent', 'storefront'],
+    reply: () => ({
+      text: `FurniHub is a furniture shopping and rental storefront built with plain HTML, CSS, JavaScript and Bootstrap. Customers pick Buy or Rent mode, filter a 210-product catalogue by type, price and colour, view products in a gallery with a drag-to-rotate view, and submit a delivery form. It runs without a server and is hosted free on GitHub Pages.`,
+      chips: ['What is ChainPulse?', 'Which tools did you use?', 'Show me the projects'],
+      section: 'projects',
+    }),
+  },
+  {
     id: 'goldenhour',
     keywords: ['goldenhour', 'golden hour', 'hospital', 'emergency', 'triage', 'ambulance', 'socket'],
     reply: () => ({

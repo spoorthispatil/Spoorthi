@@ -73,7 +73,7 @@ export function Projects() {
             index="02"
             title="Projects"
             lines={['Selected', 'work']}
-            description="Five builds where the analysis and the interface had to agree with each other. Open a card for the full case study."
+            description="Six builds where the analysis and the interface had to agree with each other. Open a card for the full case study."
           />
           <Reveal delay={0.2}>
             <div className="flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
